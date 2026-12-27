@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Complaints live in browser storage through `src/lib/store.ts` (pure rules in `src/lib/complaints.ts`); every page reads and writes through it. Why: the user asked for a backend-free prototype with all pages in sync.
