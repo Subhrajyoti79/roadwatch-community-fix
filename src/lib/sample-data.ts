@@ -1,11 +1,34 @@
-import busstop from "@/assets/issue-busstop.jpg.asset.json";
-import drain from "@/assets/issue-drain.jpg.asset.json";
-import footpath from "@/assets/issue-footpath.jpg.asset.json";
-import garbage from "@/assets/issue-garbage.jpg.asset.json";
-import pothole from "@/assets/issue-pothole.jpg.asset.json";
-import road from "@/assets/issue-road.jpg.asset.json";
-import streetlight from "@/assets/issue-streetlight.jpg.asset.json";
-import waterlogging from "@/assets/issue-waterlogging.jpg.asset.json";
+const road = {
+  url: "https://images.unsplash.com/photo-1721413059017-2c4232b10ded?auto=format&fit=crop&w=1200&q=80",
+};
+
+const streetlight = {
+  url: "https://images.unsplash.com/photo-1634358615550-a592353e8a36?auto=format&fit=crop&w=1200&q=80",
+};
+
+const garbage = {
+  url: "https://images.unsplash.com/photo-1631451705997-00e7502d6689?auto=format&fit=crop&w=1200&q=80",
+};
+
+const drain = {
+  url: "https://images.unsplash.com/photo-1706376586103-2767dbe55556?auto=format&fit=crop&w=1200&q=80",
+};
+
+const waterlogging = {
+  url: "https://images.unsplash.com/photo-1738541923029-a5243ec88d3b?auto=format&fit=crop&w=1200&q=80",
+};
+
+const pothole = {
+  url: "https://images.unsplash.com/photo-1721413059017-2c4232b10ded?auto=format&fit=crop&w=1200&q=80",
+};
+
+const footpath = {
+  url: "https://images.unsplash.com/photo-1717185691293-4ecd7072b847?auto=format&fit=crop&w=1200&q=80",
+};
+
+const busstop = {
+  url: "https://images.unsplash.com/photo-1703591564484-f30c642d8356?auto=format&fit=crop&w=1200&q=80",
+};
 
 import type { Complaint } from "./complaints";
 
